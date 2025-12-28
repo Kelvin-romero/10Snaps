@@ -1,0 +1,94 @@
+/* Propiedades generales para que todo el fondo pueda ser negro*/
+html{
+	width:100%;
+	height:100%;
+	background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.4)), url('fondo.jpg') center/cover no-repeat;
+	color:white;
+}
+.inicio,.interaccion{/*centro de manera horizontal*/
+	position:absolute;
+	top:50%;
+	left:50%;
+	transform:translate(-50%,-50%);
+}
+.uk-dropdown{
+	margin-left:200px;
+}
+.inicio .logo{
+	font-size:30px;
+	color:MediumSlateBlue;
+	color:white;
+	text-shadow:MediumSlateBlue 2px 2px 1px;
+}
+.inicio .opciones{
+	margin-top:10px;
+}
+.inicio .b{
+	padding-left:64px;
+	padding-right:64px;
+}
+.inicio .botones:hover{
+	background:rgba(123,104,238,0.8);
+}
+.inicio .icono-l{
+	margin-right:8px;
+}
+.inicio .icono-r{
+	margin-left:8px;
+}
+.cerrar{
+	display:inline;
+	background:rgb(50,50,50);
+	float:right;
+	margin-right:5px;
+	margin-top:5px;
+	padding:2px;
+	border-radius:5px;
+}
+.cerrar:hover{
+	background:MediumSlateBlue;
+}
+.juego .menu .puntos{
+	padding:5px;
+	background:MediumSlateBlue;
+	max-width:140px;
+	display:inline;
+	box-shadow:white 0px 0px 0px;
+}
+.juego .menu .iq{
+	padding:5px;
+	background:MediumSlateBlue;
+	max-width:140px;
+	display:inline;
+	box-shadow:white -2px 0px 0px;
+	margin-left:2px;
+	border-radius: 0px 0px 4px;
+}
+.juego span[uk-icon*="close"] svg{
+	color:white !important;
+}
+.juego h5,h2{
+	color:white;
+}
+.barra-progreso{
+	width:200px;
+	margin-top:10px;
+}
+.botones{
+	margin-right:5px;
+	margin-top:5px;
+	border-radius:10px;
+	background:MediumSlateBlue;
+}
+.botones:hover{
+	background:MediumSlateBlue;
+}
+.juego .boton-correcto:active{
+	background:#22ff5b;
+}
+.juego .boton-incorrecto:active{
+	background:tomato;
+}
+.interaccion{
+	margin-top:20px;
+}
